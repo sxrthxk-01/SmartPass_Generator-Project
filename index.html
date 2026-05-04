@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SmartPass Generator</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+</head>
+
+<body>
+
+  <!-- Animated Background -->
+  <div class="background"></div>
+
+  <!-- Main Container -->
+  <div class="container">
+
+    <!-- LEFT SIDE PANEL -->
+    <div class="info-panel">
+
+      <div class="logo-box">
+        <h1>SPG</h1>
+        <p>SmartPass Generator</p>
+      </div>
+
+      <div class="creator-box">
+        <span>Built by</span>
+        <h2>Sarthak Sharda</h2>
+      </div>
+
+      <div class="about-project">
+
+        <h3>About This Project</h3>
+
+        <p>
+          SmartPass Generator is a modern JavaScript-based
+          password generator that creates secure and
+          reliable passwords instantly.
+        </p>
+
+        <p>
+          This project demonstrates strong concepts of
+          DOM Manipulation, Event Handling, Functions,
+          Arrays, LocalStorage, Form Validation,
+          Responsive Web Design, and Vanilla JavaScript.
+        </p>
+
+      </div>
+
+      <!-- Stats -->
+      <div class="feature-stats">
+
+        <div class="feature-card">
+          <h2>128-bit</h2>
+          <p>Recommended entropy target</p>
+        </div>
+
+        <div class="feature-card">
+          <h2>16+</h2>
+          <p>Suggested character length</p>
+        </div>
+
+        <div class="feature-card">
+          <h2>4 Sets</h2>
+          <p>Character mix options</p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE PASSWORD GENERATOR -->
+    <div class="card">
+
+      <h1>Password Generator</h1>
+
+      <!-- Password Display -->
+      <div class="password-box">
+
+        <input
+          type="password"
+          id="password"
+          readonly
+        />
+
+        <i
+          class="fa-solid fa-eye"
+          id="togglePassword">
+        </i>
+
+      </div>
+
+      <!-- Buttons -->
+      <div class="btn-group">
+
+        <button id="generateBtn">
+          Generate
+        </button>
+
+        <button id="copyBtn">
+          Copy
+        </button>
+
+      </div>
+
+      <!-- Slider -->
+      <div class="setting">
+
+        <label>
+          Password Length:
+          <span id="lengthValue">12</span>
+        </label>
+
+        <input
+          type="range"
+          id="lengthSlider"
+          min="4"
+          max="32"
+          value="12"
+        />
+
+      </div>
+
+      <!-- Options -->
+      <div class="options">
+
+        <label>
+          <input
+            type="checkbox"
+            id="uppercase"
+            checked
+          />
+          Uppercase Letters
+        </label>
+
+        <label>
+          <input
+            type="checkbox"
+            id="lowercase"
+            checked
+          />
+          Lowercase Letters
+        </label>
+
+        <label>
+          <input
+            type="checkbox"
+            id="numbers"
+            checked
+          />
+          Numbers
+        </label>
+
+        <label>
+          <input
+            type="checkbox"
+            id="symbols"
+            checked
+          />
+          Symbols
+        </label>
+
+      </div>
+
+      <!-- Strength -->
+      <div class="strength-container">
+
+        <div class="strength-info">
+
+          <span>Password Strength</span>
+
+          <span id="strengthText">
+            Medium
+          </span>
+
+        </div>
+
+        <div class="strength-bar">
+          <div
+            class="strength-fill"
+            id="strengthFill">
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Password History -->
+      <div class="history">
+
+        <h3>Password History</h3>
+
+        <ul id="historyList"></ul>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    Password Copied Successfully!
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
